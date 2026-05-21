@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+
+  /* Dark palette */
+  --color-bg:       #0e0e0f;
+  --color-bg2:      #141416;
+  --color-bg3:      #1a1a1d;
+  --color-bg4:      #222226;
+  --color-line:     #2a2a2e;
+  --color-line2:    #333338;
+  --color-text:     #e8e6e1;
+  --color-muted:    #9a9896;
+  --color-subtle:   #5e5c5a;
+
+  /* Accent gold */
+  --color-gold:     #e8c97a;
+  --color-gold2:    #c9a84c;
+  --color-gold-dim: rgba(232,201,122,0.12);
+
+  /* States */
+  --color-ok:       #5cb88a;
+  --color-ok-dim:   rgba(92,184,138,0.10);
+  --color-danger:   #e05c5c;
+  --color-danger-dim: rgba(224,92,92,0.10);
+
+  /* Radius */
+  --radius-sm:  3px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-btn: 4px;
+
+  --shadow-card: 0 2px 24px rgba(0,0,0,0.4);
+  --shadow-pop:  0 8px 40px rgba(0,0,0,0.6);
+}
+
+:root {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--color-bg2); }
+::-webkit-scrollbar-thumb { background: var(--color-line2); border-radius: 3px; }
